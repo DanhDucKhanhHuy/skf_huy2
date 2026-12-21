@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.npz
+*.pt
+*.egg-info/
+/work_dir/
+/runs/
+.ipynb_checkpoints/
