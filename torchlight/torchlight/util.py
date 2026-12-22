@@ -13,7 +13,6 @@ import torch
 import torch.nn as nn
 import torch.optim as optim
 from torch.autograd import Variable
-from torchpack.runner.hooks import PaviLogger
 
 
 class IO():
@@ -30,6 +29,8 @@ class IO():
     def log(self, *args, **kwargs):
         try:
             if self.pavi_logger is None:
+                from torchpack.runner.hooks import PaviLogger
+
                 url = 'http://pavi.parrotsdnn.org/log'
                 with open(self.session_file, 'r') as f:
                     info = dict(session_file=self.session_file, session_text=f.read(), model_text=self.model_text)
