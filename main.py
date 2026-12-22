@@ -25,6 +25,8 @@ import yaml
 from tensorboardX import SummaryWriter
 from tqdm import tqdm
 
+# Prefer the bundled package over the repository's namespace directory.
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'torchlight'))
 from torchlight import DictAction
 
 # LR Scheduler
